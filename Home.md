@@ -1,1 +1,2 @@
-Welcome to the SocNet wiki!
+Welcome to the SocNet Project wiki!
+Feel free to add content.
